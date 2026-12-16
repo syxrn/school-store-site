@@ -1,0 +1,349 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 764" role="img" aria-labelledby="churros-machine-title">
+  <!--
+    츄러스 기계 (카트). 2026-12-16 사용자가 준 사진 네 장을 보고 Claude가 그린 정면도. 원근은 빼고 좌우를 맞췄다.
+      전체 사진: 전체 비율과 부품 자리. 다이얼은 HI, 타이머는 06:18인 굽는 중 모습을 그렸다.
+      조작판 사진 두 장: 릴레이 타이머, 켜짐/꺼짐 스위치 판, 부저, 다이얼 글자와 V 표시, 빨간 불, 차단기
+      아래쪽 사진: 아래 판 다섯 칸, 검은 둥근 손잡이와 놋쇠 손잡이 자리, 점검표
+    앞으로 튀어나온 아래 손잡이 둘만 사진처럼 살짝 위에서 본 모양이다. 그래야 튀어나온 것이 보인다.
+    공식 자산이 아니다. 기계 위 선반의 물건(호일·장갑 상자·휴지·바구니)은 기계가 아니라서 그리지 않았다.
+    상표·형식 글자(릴레이·차단기 제조사, 형식 번호, 인증 마크)와 점검표의 손글씨 제목은 가는 선으로만 남겼다.
+    기계에 적힌 기능 글자(다이얼 OFF·LO·2~6·HI, 켜짐·꺼짐, UP·ON·10MIN, BUZZER, LINE·LOAD, 타이머 단추 이름,
+    점검표 칸 이름)는 그대로 옮겼다.
+    색은 src/styles/tokens.css 값과 그 섞음을 그대로 옮겼다. img 태그로 쓰면 페이지의 CSS 변수가 닿지 않기 때문이다.
+      잉크 #3b5c45, 잉크 딥 #2d4736, 카드 #fffdf7, 아이보리 #fff8ec, 버터 #fde9a9, 데이지 #f2c230,
+      세이지 딥 #6aa877, 코랄 #d2614a, 블러시 페일 #ffe3e8
+      스테인리스 #edeee7(잉크 9% + 카드), #dce0d7(잉크 18%), #c4cdc2(잉크 30%), 기계 안 #e4e2d5(잉크 14% + 아이보리)
+      릴레이·차단기 몸 #e7e5d8(아이보리 88% + 잉크 12%), 타이머 화면 #e5f1e2(세이지 35% + 카드)
+      츄러스 #f9d979(데이지 40% + 버터), 나무 손잡이 #e08d3e(코랄 55% + 데이지)
+      놋쇠(스위치 판, 유리 테, 아래 손잡이)는 버터. 검은 판 위의 더 검은 것(다이얼 면, 부저 고리)은 잉크 딥.
+      실제 타이머 단추는 파랑이지만 색표에 파랑이 없어 세이지 딥으로 칠했다.
+    선 굵기: 큰 윤곽 4, 부품 2~3, 잔무늬 1~1.5 (가로 300px로 보이면 큰 윤곽이 사이트 테두리와 같은 2px).
+    스위치·다이얼이 무슨 일을 하는지는 적지 않았다(팀 자료 없음).
+  -->
+  <title id="churros-machine-title">츄러스 기계</title>
+  <defs>
+    <clipPath id="glass-left">
+      <rect x="127" y="220" width="147" height="256" rx="2" />
+    </clipPath>
+    <clipPath id="glass-right">
+      <rect x="328" y="220" width="147" height="256" rx="2" />
+    </clipPath>
+
+    <!-- 포장한 츄러스 한 봉 (가운데가 0,0). 체크무늬 띠가 아래쪽, 위로 츄러스 끝이 나온다. -->
+    <g id="sleeve">
+      <rect x="-5.5" y="-35" width="11" height="14" rx="5.5" fill="#f9d979" stroke-width="2" />
+      <path d="M-2 -32v8M2 -31v8" stroke-width="1" stroke-opacity=".5" />
+      <rect x="-9" y="-26" width="18" height="52" rx="1.5" fill="#f2c230" stroke="none" />
+      <path d="M-9 8h4.5v4.5h-4.5zM0 8h4.5v4.5H0zM-4.5 12.5H0V17h-4.5zM4.5 12.5H9V17H4.5zM-9 17h4.5v4.5h-4.5zM0 17h4.5v4.5H0zM-4.5 21.5H0V26h-4.5zM4.5 21.5H9V26H4.5z" fill="#fffdf7" stroke="none" />
+      <path d="M-9 8H9" stroke-width="1.5" />
+      <rect x="-9" y="-26" width="18" height="52" rx="1.5" stroke-width="2" />
+    </g>
+
+    <!-- 레버 스위치 밑판 (가운데가 0,0): 놋쇠 판에 돋을새김 켜짐/꺼짐, 놋쇠 고리, 육각 너트, 은색 목 -->
+    <g id="toggle-base">
+      <rect x="-5.9" y="-13.75" width="11.8" height="27.5" rx="1.2" fill="#fde9a9" stroke-width="1.6" />
+      <g fill="#3b5c45" fill-opacity=".7" stroke="none" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="3.6" font-weight="700" text-anchor="middle">
+        <text y="-8.6">켜짐</text>
+        <text y="12.7">꺼짐</text>
+      </g>
+      <circle r="7.8" fill="#fde9a9" stroke-width="1.6" />
+      <polygon points="4.59,2.65 0,5.3 -4.59,2.65 -4.59,-2.65 0,-5.3 4.59,-2.65" fill="#fde9a9" stroke-width="1.1" />
+      <circle r="3.1" fill="#dce0d7" stroke-width="1.2" />
+    </g>
+
+    <!-- 유리 너머 기계 안. 두 유리에 같은 그림을 각각 잘라 넣는다. -->
+    <g id="inside">
+      <!-- 안쪽 천장 모서리와 뒤 모서리 -->
+      <path d="M127 220L146 233H456L475 220M146 233V364M456 233V364" stroke-width="1.5" stroke-opacity=".45" />
+      <!-- 왼쪽 안의 흰 둥근 덮개 둘 -->
+      <path d="M148 364V332a27 27 0 0 1 54 0V364Z" fill="#fffdf7" stroke-width="2" stroke-opacity=".55" />
+      <path d="M208 364V332a27 27 0 0 1 54 0V364Z" fill="#fffdf7" stroke-width="2" stroke-opacity=".55" />
+      <!-- 오른쪽 안에 세운 봉 -->
+      <path d="M420 236V364" stroke-width="8" />
+      <path d="M420 236V364" stroke="#fffdf7" stroke-width="4.5" />
+      <!-- 쟁반 아래 그늘 -->
+      <rect x="127" y="420" width="348" height="56" fill="#c4cdc2" stroke="none" />
+      <!-- 호일 깐 쟁반 -->
+      <path d="M150 364H452L470 414H132Z" fill="#edeee7" stroke-width="2" />
+      <path d="M158 372l6 4-3 5 7 3M248 369l5 6 6-2 4 5M296 380l-4 6 6 3M318 371l6 3-2 6M462 402l-8-3-2 6M142 404l8-2 3 4M200 410l6-3 5 3" stroke-width="1.1" stroke-opacity=".45" />
+      <rect x="128" y="414" width="346" height="9" rx="2" fill="#dce0d7" stroke-width="2.5" />
+      <path d="M140 414l5 4 6-3 7 4M296 414l6 3 5-3M420 414l4 4 7-2" stroke-width="1" stroke-opacity=".5" />
+      <!-- 왼쪽: 포장한 츄러스 세 봉 -->
+      <use href="#sleeve" transform="translate(166 390) rotate(28)" />
+      <use href="#sleeve" transform="translate(194 389) rotate(28)" />
+      <use href="#sleeve" transform="translate(222 391) rotate(28)" />
+      <!-- 오른쪽: 츄러스 여덟 개. 한 개 = 잉크 윤곽 + 노릇한 몸 + 골 두 줄 -->
+      <path d="M346 370L368 410" stroke-width="11" />
+      <path d="M346 370L368 410" stroke="#f9d979" stroke-width="7.5" />
+      <path d="M348.94 371.81L368.04 406.55M345.96 373.45L365.06 408.19" stroke-width="1" stroke-opacity=".45" />
+      <path d="M358 370L380 410" stroke-width="11" />
+      <path d="M358 370L380 410" stroke="#f9d979" stroke-width="7.5" />
+      <path d="M360.94 371.81L380.04 406.55M357.96 373.45L377.06 408.19" stroke-width="1" stroke-opacity=".45" />
+      <path d="M370 370L392 410" stroke-width="11" />
+      <path d="M370 370L392 410" stroke="#f9d979" stroke-width="7.5" />
+      <path d="M372.94 371.81L392.04 406.55M369.96 373.45L389.06 408.19" stroke-width="1" stroke-opacity=".45" />
+      <path d="M382 370L404 410" stroke-width="11" />
+      <path d="M382 370L404 410" stroke="#f9d979" stroke-width="7.5" />
+      <path d="M384.94 371.81L404.04 406.55M381.96 373.45L401.06 408.19" stroke-width="1" stroke-opacity=".45" />
+      <path d="M394 370L416 410" stroke-width="11" />
+      <path d="M394 370L416 410" stroke="#f9d979" stroke-width="7.5" />
+      <path d="M396.94 371.81L416.04 406.55M393.96 373.45L413.06 408.19" stroke-width="1" stroke-opacity=".45" />
+      <path d="M406 370L428 410" stroke-width="11" />
+      <path d="M406 370L428 410" stroke="#f9d979" stroke-width="7.5" />
+      <path d="M408.94 371.81L428.04 406.55M405.96 373.45L425.06 408.19" stroke-width="1" stroke-opacity=".45" />
+      <path d="M418 370L440 410" stroke-width="11" />
+      <path d="M418 370L440 410" stroke="#f9d979" stroke-width="7.5" />
+      <path d="M420.94 371.81L440.04 406.55M417.96 373.45L437.06 408.19" stroke-width="1" stroke-opacity=".45" />
+      <path d="M430 370L452 410" stroke-width="11" />
+      <path d="M430 370L452 410" stroke="#f9d979" stroke-width="7.5" />
+      <path d="M432.94 371.81L452.04 406.55M429.96 373.45L449.06 408.19" stroke-width="1" stroke-opacity=".45" />
+    </g>
+  </defs>
+
+  <!-- 그림 바탕: 사이트의 그림 바탕(블러시 페일). 새 탭에서 따로 열어도 같은 바탕으로 보이게 -->
+  <rect width="600" height="764" fill="#ffe3e8" />
+
+  <g fill="none" stroke="#3b5c45" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 바닥 선 -->
+    <path d="M28 750H572" stroke-width="2.5" stroke-opacity=".4" />
+
+    <!-- 몸통과 양옆 기둥 (스테인리스) -->
+    <rect x="56" y="54" width="490" height="692" rx="4" fill="#edeee7" stroke-width="4" />
+    <path d="M86 58V738M516 58V738" stroke-width="2.5" />
+    <path d="M64 62V734M538 62V734" stroke-width="1.5" stroke-opacity=".3" />
+    <!-- 바닥 테 -->
+    <path d="M56 738H546V742a4 4 0 0 1-4 4H60a4 4 0 0 1-4-4Z" fill="#dce0d7" stroke-width="4" />
+
+    <!-- ── 위: 검은 조작판. 부품 가운데는 모두 y 128 한 줄(판 가운데보다 조금 아래) ── -->
+    <rect x="92" y="62" width="418" height="120" rx="4" fill="#3b5c45" stroke-width="3" />
+    <rect x="86" y="182" width="430" height="10" fill="#dce0d7" stroke-width="2.5" />
+
+    <!-- 1) 릴레이 타이머: 베이지 액자 틀과 아이보리 면, 투명한 톱니 손잡이 아래 검은 눈금판(0~10),
+            손잡이의 빨간 바늘, 오른쪽 위아래 UP·ON 작은 불, 오른쪽 아래 10MIN 띠 -->
+    <rect x="115.5" y="100" width="50" height="56" rx="1.5" fill="#e7e5d8" stroke-width="2.2" />
+    <rect x="117.8" y="102.3" width="45.4" height="51.4" rx="1" stroke-width=".7" stroke-opacity=".35" />
+    <rect x="120" y="104.5" width="41" height="47" rx=".6" fill="#fff8ec" stroke-width="1.1" />
+    <path d="M123.6 109.8h4.5m1.5 0h4.5m1.5 0h7.5M121.3 145.9h5.3M121.3 148.9h6.7" stroke-width="1" stroke-opacity=".5" />
+    <g fill="#3b5c45" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="2.7" font-weight="700" text-anchor="middle">
+      <text x="152.5" y="115.3">UP</text>
+      <text x="155.3" y="144.6">ON</text>
+    </g>
+    <circle cx="153.2" cy="117.9" r="1.25" fill="#d2614a" stroke-width=".6" />
+    <circle cx="155.6" cy="139.6" r="1.25" fill="#d2614a" stroke-width=".6" />
+    <rect x="147.2" y="146.6" width="10.2" height="3.1" rx=".4" fill="#3b5c45" stroke="none" />
+    <text x="152.3" y="148.95" fill="#fff8ec" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="2.35" font-weight="700" text-anchor="middle">10MIN</text>
+    <circle cx="136" cy="128" r="13" fill="#2d4736" stroke="none" />
+    <path d="M124.9 128L123.4 128M124.5 125.87L123.61 125.7M125.64 124.02L124.24 123.48M126.02 121.89L125.26 121.42M127.75 120.57L126.64 119.57M128.88 118.72L128.33 118M130.96 118.11L130.28 116.77M132.68 116.78L132.42 115.92M134.84 116.96L134.68 115.47M136.92 116.34L136.99 115.44M138.87 117.28L139.26 115.83M141.04 117.44L141.42 116.63M142.52 119.02L143.41 117.81M144.49 119.95L145.14 119.33M145.31 121.95L146.57 121.14M146.81 123.52L147.64 123.18M146.86 125.69L148.32 125.38M147.7 127.69L148.6 127.67M146.96 129.74L148.44 129.97M147.03 131.91L147.88 132.21M145.61 133.55L146.91 134.3" stroke="#fff8ec" stroke-width=".55" stroke-linecap="butt" />
+    <g fill="#fff8ec" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="2.9" font-weight="700" text-anchor="middle">
+      <text x="129.68" y="123.31">2</text>
+      <text x="135.11" y="120.55">4</text>
+      <text x="141" y="122.12">6</text>
+      <text x="144.31" y="127.23">8</text>
+      <text x="143.36" y="133.25">10</text>
+    </g>
+    <circle cx="136" cy="128" r="14.4" stroke="#fff8ec" stroke-width="2.8" stroke-opacity=".55" />
+    <circle cx="136" cy="128" r="14.4" stroke-width="2.8" stroke-opacity=".3" stroke-dasharray=".5 1.2" stroke-linecap="butt" />
+    <circle cx="136" cy="128" r="15.8" stroke-width="1.2" />
+    <path d="M128.1 127.72L120.41 127.46" stroke="#d2614a" stroke-width="1.3" />
+    <circle cx="136" cy="128" r="5.4" fill="#fffdf7" stroke-width="1.3" />
+    <circle cx="136" cy="128" r="3.9" stroke-width=".7" stroke-opacity=".3" />
+
+    <!-- 2) 레버 스위치: 왼쪽 것은 레버가 아래(꺼짐 쪽)로 누워 있다 -->
+    <use href="#toggle-base" transform="translate(199.5 128)" />
+    <g transform="translate(199.5 128) rotate(-25)">
+      <path d="M0 0H-5" stroke-width="3.6" />
+      <path d="M0 0H-5" stroke="#dce0d7" stroke-width="2" />
+      <rect x="-13.5" y="-2.6" width="9.5" height="5.2" rx="1.8" fill="#6aa877" stroke-width="1.4" />
+      <path d="M-12 -1.1H-6" stroke="#fffdf7" stroke-width=".9" stroke-opacity=".55" />
+    </g>
+
+    <!-- 3) 부저: 검은 톱니 고리, 크롬 테, 흰 면에 소리 구멍 두 줄(여덟 묶음), 가운데 BUZZER 글자 -->
+    <circle cx="242.5" cy="128" r="16.6" fill="#2d4736" stroke="none" />
+    <circle cx="242.5" cy="128" r="15.9" stroke="#fffdf7" stroke-width="1.3" stroke-opacity=".22" stroke-dasharray=".5 .9" stroke-linecap="butt" />
+    <circle cx="242.5" cy="128" r="13.8" fill="#edeee7" stroke-width="2" />
+    <circle cx="242.5" cy="128" r="11.9" fill="#fffdf7" stroke-width=".9" stroke-opacity=".45" />
+    <circle cx="242.5" cy="128" r="9.4" stroke-width="1.15" stroke-opacity=".75" stroke-dasharray="4.6 2.78" stroke-dashoffset="2.3" stroke-linecap="butt" />
+    <circle cx="242.5" cy="128" r="7.9" stroke-width="1.15" stroke-opacity=".75" stroke-dasharray="3.85 2.35" stroke-dashoffset="1.93" stroke-linecap="butt" />
+    <text x="242.5" y="129.1" fill="#3b5c45" fill-opacity=".55" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="3" font-weight="700" text-anchor="middle" letter-spacing=".1">BUZZER</text>
+
+    <!-- 4) 레버 스위치: 오른쪽 것은 레버가 위(켜짐 쪽)로 서서 앞으로 나와 있다 -->
+    <use href="#toggle-base" transform="translate(287 128)" />
+    <g transform="translate(287 128)">
+      <path d="M0 0V-4.6" stroke-width="3.6" />
+      <path d="M0 0V-4.6" stroke="#dce0d7" stroke-width="2" />
+      <rect x="-5.3" y="-7.4" width="10.6" height="6.2" rx="2" fill="#6aa877" stroke-width="1.4" />
+      <path d="M-3.6 -4.3H3.6" stroke="#fffdf7" stroke-width="1.3" stroke-opacity=".6" />
+    </g>
+
+    <!-- 5) 큰 다이얼: 크롬 테 맨 위 V 표시는 고정이고, 검은 숫자판이 손잡이와 함께 돈다. V 밑 글자가 맞춘 값(여기서는 HI).
+            글자는 둘레를 따라 바깥쪽을 보고 시계 방향으로 2 · LO · OFF · HI · 6 · 5 · 4 · 3 순서. 손잡이 막대는 OFF와 4를 잇는 방향. -->
+    <circle cx="352" cy="128" r="30" fill="#edeee7" stroke-width="2.5" />
+    <path d="M325.73 120.96A27.2 27.2 0 0 1 340.5 103.35M376.02 115.23A27.2 27.2 0 0 1 377.22 138.19" stroke="#fffdf7" stroke-width="2.4" />
+    <circle cx="352" cy="128" r="25.2" stroke-width="1" stroke-opacity=".45" />
+    <circle cx="352" cy="128" r="24.3" fill="#2d4736" stroke="none" />
+    <path d="M349.1 98.4L352 102.6L354.9 98.4" stroke-width="1.6" />
+    <g transform="rotate(-135 352 128)">
+      <path d="M352 106.5L352 105M360.23 108.14L360.8 106.75M367.2 112.8L368.26 111.74M371.86 119.77L373.25 119.2M373.5 128L375 128M371.86 136.23L373.25 136.8M367.2 143.2L368.26 144.26M360.23 147.86L360.8 149.25M352 149.5L352 151M343.77 147.86L343.2 149.25M336.8 143.2L335.74 144.26M332.14 136.23L330.75 136.8M330.5 128L329 128M332.14 119.77L330.75 119.2M336.8 112.8L335.74 111.74M343.77 108.14L343.2 106.75" stroke="#fff8ec" stroke-width="1.2" stroke-linecap="butt" />
+      <g fill="#fff8ec" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="4.2" font-weight="700" text-anchor="middle">
+        <text x="352" y="110.6">2</text>
+        <text x="352" y="110.6" transform="rotate(45 352 128)">LO</text>
+        <text x="352" y="110.6" transform="rotate(90 352 128)">OFF</text>
+        <text x="352" y="110.6" transform="rotate(135 352 128)">HI</text>
+        <text x="352" y="110.6" transform="rotate(180 352 128)">6</text>
+        <text x="352" y="110.6" transform="rotate(225 352 128)">5</text>
+        <text x="352" y="110.6" transform="rotate(270 352 128)">4</text>
+        <text x="352" y="110.6" transform="rotate(315 352 128)">3</text>
+      </g>
+      <!-- 손잡이 막대와 가운데 은색 판 -->
+      <rect x="339" y="120" width="26" height="16" rx="6" fill="#3b5c45" stroke="#fffdf7" stroke-width=".8" stroke-opacity=".4" />
+      <path d="M342 122.4H362" stroke="#fffdf7" stroke-width=".7" stroke-opacity=".3" />
+      <rect x="341.5" y="124.6" width="21" height="6.8" rx="1" fill="#edeee7" stroke-width="1" />
+      <path d="M344 126.6H360M344 129.2H356" stroke-width=".6" stroke-opacity=".3" />
+    </g>
+
+    <!-- 6) 빨간 불: 흰 테, 동심원 무늬 렌즈 -->
+    <circle cx="415.5" cy="128" r="8.8" fill="#fffdf7" stroke-width="1.6" />
+    <circle cx="415.5" cy="128" r="6.6" fill="#d2614a" stroke-width="1.3" />
+    <g stroke="#ffe3e8" stroke-width=".6" stroke-opacity=".55">
+      <circle cx="415.5" cy="128" r="4.9" />
+      <circle cx="415.5" cy="128" r="3.3" />
+      <circle cx="415.5" cy="128" r="1.7" />
+    </g>
+    <path d="M410.33 125.59A5.7 5.7 0 0 1 413.55 122.64" stroke="#fff8ec" stroke-width="1.1" stroke-opacity=".85" />
+
+    <!-- 7) 누전 차단기: 위아래 십자 나사, 가운데 솟은 칸에 검은 레버(위로 올라가 있음), 노란 시험 단추,
+            오른쪽 설명 스티커. LINE·LOAD·ON·OFF는 몸에 돋을새김된 글자 -->
+    <g fill="#dce0d7" stroke-width="1">
+      <circle cx="468.5" cy="98" r="2.7" />
+      <circle cx="463" cy="154.6" r="2.7" />
+    </g>
+    <path d="M467.2 97.5L469.8 98.5M468 99.3L469 96.7M461.7 154.1L464.3 155.1M462.5 155.9L463.5 153.3" stroke-width=".8" />
+    <rect x="449.5" y="104.5" width="32" height="47" rx="1.5" fill="#e7e5d8" stroke-width="2.2" />
+    <rect x="459.5" y="109.5" width="17.8" height="36.5" rx="1" fill="#fff8ec" stroke-width=".9" stroke-opacity=".55" />
+    <g fill="#3b5c45" fill-opacity=".5" stroke="none" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="middle">
+      <text x="468" y="108.6" font-size="2.6">LINE</text>
+      <text x="454.4" y="118.3" font-size="2">ON</text>
+      <text x="454.4" y="129.2" font-size="2">OFF</text>
+      <text x="466" y="150.3" font-size="2.4">LOAD</text>
+    </g>
+    <rect x="463.8" y="112.4" width="7.8" height="18.6" rx="1" fill="#3b5c45" stroke="none" />
+    <rect x="464.6" y="113" width="6.2" height="15.4" rx="1" fill="#2d4736" stroke-width=".9" />
+    <rect x="464.6" y="113" width="6.2" height="4.2" rx="1" fill="#c4cdc2" stroke-width=".9" />
+    <circle cx="467.7" cy="133.8" r=".9" stroke-width=".6" stroke-opacity=".6" />
+    <rect x="461.7" y="137.2" width="7.6" height="4" rx="2" fill="#f2c230" stroke-width="1" />
+    <rect x="472.8" y="113.4" width="7.8" height="28.6" fill="#fffdf7" stroke-width=".8" />
+    <rect x="472.8" y="113.4" width="7.8" height="2.4" fill="#f2c230" stroke-width=".8" />
+    <path d="M474 118.4h5.4M474 120.6h4.2M474 122.8h5.4M474 125h3.6M474 127.2h5.4M474 129.4h4.6M474 131.6h5M478.2 136.4h1.4M478.2 138.6h1.4" stroke-width=".55" stroke-opacity=".5" />
+    <circle cx="475.6" cy="137.6" r="1.7" stroke-width=".7" />
+
+    <!-- ── 가운데: 유리문 두 짝. 문틀은 네 모서리를 45도로 이어 붙였다 ── -->
+    <rect x="101" y="194" width="199" height="306" rx="3" fill="#edeee7" stroke-width="4" />
+    <rect x="108" y="201" width="185" height="292" rx="2" stroke-width="1.5" stroke-opacity=".4" />
+    <rect x="302" y="194" width="199" height="306" rx="3" fill="#edeee7" stroke-width="4" />
+    <rect x="309" y="201" width="185" height="292" rx="2" stroke-width="1.5" stroke-opacity=".4" />
+    <path d="M101 194L123 216M300 194L278 216M101 500L123 480M300 500L278 480M302 194L324 216M501 194L479 216M302 500L324 480M501 500L479 480" stroke-width="1.5" stroke-opacity=".5" />
+    <rect x="123" y="216" width="155" height="264" rx="2" fill="#fde9a9" stroke-width="2" />
+    <rect x="127" y="220" width="147" height="256" rx="2" fill="#e4e2d5" stroke-width="2" />
+    <rect x="324" y="216" width="155" height="264" rx="2" fill="#fde9a9" stroke-width="2" />
+    <rect x="328" y="220" width="147" height="256" rx="2" fill="#e4e2d5" stroke-width="2" />
+    <use href="#inside" clip-path="url(#glass-left)" />
+    <use href="#inside" clip-path="url(#glass-right)" />
+    <rect x="127" y="220" width="147" height="256" rx="2" stroke-width="2" />
+    <rect x="328" y="220" width="147" height="256" rx="2" stroke-width="2" />
+    <!-- 유리 반사 -->
+    <path d="M138 302L178 238M440 304L466 262" stroke="#fffdf7" stroke-width="3" />
+    <path d="M150 318L196 244M452 318L470 290" stroke="#fffdf7" stroke-width="1.6" />
+
+    <!-- 경첩 넷 -->
+    <g fill="#dce0d7" stroke-width="2.5">
+      <rect x="89" y="200" width="14" height="58" rx="3" />
+      <rect x="89" y="436" width="14" height="58" rx="3" />
+      <rect x="499" y="206" width="14" height="58" rx="3" />
+      <rect x="499" y="438" width="14" height="58" rx="3" />
+    </g>
+    <path d="M96 203V255M96 439V491M506 209V261M506 441V493" stroke-width="1.5" stroke-opacity=".6" />
+    <path d="M99.5 212h.01M99.5 246h.01M99.5 448h.01M99.5 482h.01M502.5 218h.01M502.5 252h.01M502.5 450h.01M502.5 484h.01" stroke-width="2.6" />
+
+    <!-- 문 손잡이 둘: 금속 막대 가운데에 나무 손잡이 -->
+    <rect x="283" y="304" width="12" height="7" rx="2" fill="#dce0d7" stroke-width="2" />
+    <rect x="283" y="409" width="12" height="7" rx="2" fill="#dce0d7" stroke-width="2" />
+    <rect x="285" y="298" width="8" height="124" rx="4" fill="#edeee7" stroke-width="2.5" />
+    <rect x="283.5" y="330" width="11" height="62" rx="3" fill="#e08d3e" stroke-width="2.5" />
+    <path d="M287 336v50M291 340v44" stroke-width="1" stroke-opacity=".45" />
+    <rect x="307" y="304" width="12" height="7" rx="2" fill="#dce0d7" stroke-width="2" />
+    <rect x="307" y="409" width="12" height="7" rx="2" fill="#dce0d7" stroke-width="2" />
+    <rect x="309" y="298" width="8" height="124" rx="4" fill="#edeee7" stroke-width="2.5" />
+    <rect x="307.5" y="330" width="11" height="62" rx="3" fill="#e08d3e" stroke-width="2.5" />
+    <path d="M311 336v50M315 340v44" stroke-width="1" stroke-opacity=".45" />
+
+    <!-- ── 아래: 위에서부터 문 밑 판, 검은 틈, 튀어나온 서랍 판(검은 둥근 손잡이), 판, 놋쇠 손잡이 판, 맨 아래 판(점검표) ── -->
+    <rect x="92" y="502" width="418" height="42" fill="#edeee7" stroke-width="2.5" />
+    <path d="M98 508H504" stroke-width="1.5" stroke-opacity=".3" />
+    <!-- 서랍 판이 앞으로 나와 생긴 검은 틈. 오른쪽 끝으로 안쪽 호일이 조금 보인다 -->
+    <rect x="92" y="544" width="418" height="4.5" fill="#3b5c45" stroke="none" />
+    <path d="M480 548.5l2.6-3 3.2 1.9 3-2.6 3.4 2.3 3-2.2 3.4 1.9 3.8-1.8V548.5Z" fill="#edeee7" stroke-width=".7" />
+    <!-- 서랍 아래 판 (조금 들어가 있다) -->
+    <rect x="92" y="608" width="418" height="36" fill="#dce0d7" stroke-width="2.5" />
+    <!-- 튀어나온 서랍 판: 앞면 + 앞으로 꺾인 위 턱 -->
+    <rect x="92" y="554" width="418" height="54" fill="#edeee7" stroke-width="2.5" />
+    <rect x="88" y="548" width="426" height="8" rx="2" fill="#fffdf7" stroke-width="3" />
+    <path d="M104 571H268M334 571H498" stroke-width="1" stroke-opacity=".18" />
+
+    <!-- 검은 둥근 손잡이: 서랍 판 가운데 위쪽에서 앞으로 곧게 튀어나온 굵은 막대. 끝면 가운데에 구멍이 있다 -->
+    <path d="M287 600V565.5a14 4.5 0 0 1 28 0V600Z" fill="#3b5c45" stroke-width="2.5" />
+    <path d="M292.6 568.5V592" stroke="#edeee7" stroke-width="2" stroke-opacity=".5" />
+    <path d="M287.4 591a14 4.2 0 0 0 27.2 0" stroke="#fffdf7" stroke-width=".9" stroke-opacity=".3" />
+    <ellipse cx="301" cy="600" rx="14" ry="11" fill="#2d4736" stroke-width="2.5" />
+    <ellipse cx="301" cy="600" rx="11.4" ry="8.8" stroke="#edeee7" stroke-width="1" stroke-opacity=".45" />
+    <ellipse cx="301" cy="600" rx="4.8" ry="3.9" fill="#dce0d7" stroke-width="1.3" />
+    <ellipse cx="301" cy="600" rx="2.6" ry="2" fill="#3b5c45" stroke="none" />
+
+    <!-- 놋쇠 손잡이 판과 그 위 턱 -->
+    <rect x="92" y="648" width="418" height="18" fill="#edeee7" stroke-width="2.5" />
+    <rect x="90" y="644" width="422" height="4.5" rx="1.5" fill="#fffdf7" stroke-width="2" />
+    <!-- 맨 아래 판 -->
+    <rect x="92" y="666" width="418" height="72" fill="#dce0d7" stroke-width="2.5" />
+    <path d="M118 684h46M150 712h34M226 700h52M300 724h40" stroke-width="1" stroke-opacity=".25" />
+
+    <!-- 놋쇠 손잡이: 두 끝을 판에 박은 ㄷ자 손잡이. 위에서 본 모양이라 앞쪽 막대가 아래로 보인다 -->
+    <path d="M256 651V661a7 7 0 0 0 7 7H339a7 7 0 0 0 7-7V651" stroke-width="9" />
+    <path d="M256 651V661a7 7 0 0 0 7 7H339a7 7 0 0 0 7-7V651" stroke="#fde9a9" stroke-width="5" />
+    <rect x="251.6" y="648.4" width="8.8" height="5.6" rx="2" fill="#fde9a9" stroke-width="1.6" />
+    <rect x="341.6" y="648.4" width="8.8" height="5.6" rx="2" fill="#fde9a9" stroke-width="1.6" />
+
+    <!-- 붙여 둔 점검표: 제목 줄, 두 묶음 머리 줄, 점검일 · 확인 칸, 빈 줄 일곱 -->
+    <rect x="386" y="665" width="95" height="71" fill="#fffdf7" stroke-width="1.8" />
+    <path d="M417.3 669.4h9m1.8 0h6m1.8 0h6m1.8 0h6M400 675.2h22.5M444.5 675.2h22.5" stroke-width="1.1" stroke-opacity=".55" />
+    <path d="M389 672.4H478V734.5H389ZM389 677.8H478M389 683.4H478M389 690.7H478M389 698H478M389 705.3H478M389 712.6H478M389 719.9H478M389 727.2H478M433.5 672.4V734.5M411.25 677.8V734.5M455.75 677.8V734.5" stroke-width=".8" stroke-opacity=".55" />
+    <g fill="#3b5c45" fill-opacity=".75" stroke="none" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="3" font-weight="700" text-anchor="middle">
+      <text x="400.1" y="682.1">점검일</text>
+      <text x="422.4" y="682.1">확인</text>
+      <text x="444.6" y="682.1">점검일</text>
+      <text x="466.9" y="682.1">확인</text>
+    </g>
+
+    <!-- ── 맨 위 판 ── -->
+    <path d="M50 30H550L560 42H40Z" fill="#fffdf7" stroke-width="4" />
+    <rect x="40" y="42" width="520" height="16" rx="3" fill="#edeee7" stroke-width="4" />
+    <path d="M48 47.5H552" stroke-width="1.2" stroke-opacity=".3" />
+
+    <!-- 8) 오른쪽 기둥에 붙인 디지털 타이머. 화면은 사진 그대로 06:18이고 숫자는 7칸 숫자 모양 -->
+    <rect x="486" y="89" width="72" height="63" rx="11" fill="#fffdf7" stroke-width="3" />
+    <rect x="497" y="98" width="50" height="28" rx="3.5" fill="#e5f1e2" stroke-width="2" />
+    <path d="M503.13 102.45L504.31 101.4L509.41 101.4L510.33 102.45L509.16 103.5L504.06 103.5ZM510.73 102.9L511.65 103.95L511.06 108.9L509.88 109.95L508.96 108.9L509.55 103.95ZM509.78 110.85L510.7 111.9L510.11 116.85L508.93 117.9L508.01 116.85L508.6 111.9ZM501.23 118.35L502.4 117.3L507.5 117.3L508.43 118.35L507.25 119.4L502.15 119.4ZM501.68 110.85L502.6 111.9L502.01 116.85L500.83 117.9L499.91 116.85L500.5 111.9ZM502.63 102.9L503.55 103.95L502.96 108.9L501.78 109.95L500.86 108.9L501.45 103.95ZM515.53 102.45L516.71 101.4L521.81 101.4L522.73 102.45L521.56 103.5L516.46 103.5ZM522.18 110.85L523.1 111.9L522.51 116.85L521.33 117.9L520.41 116.85L521 111.9ZM513.63 118.35L514.8 117.3L519.9 117.3L520.83 118.35L519.65 119.4L514.55 119.4ZM514.08 110.85L515 111.9L514.41 116.85L513.23 117.9L512.31 116.85L512.9 111.9ZM515.03 102.9L515.95 103.95L515.36 108.9L514.18 109.95L513.26 108.9L513.85 103.95ZM514.58 110.4L515.76 109.35L520.86 109.35L521.78 110.4L520.6 111.45L515.5 111.45ZM536.83 102.53L537.43 103.2L537.11 105.88L536.35 106.55L535.76 105.88L536.08 103.2ZM536.24 107.45L536.84 108.12L536.52 110.8L535.76 111.48L535.17 110.8L535.49 108.12ZM540.39 102.08L541.14 101.4L543.44 101.4L544.04 102.08L543.28 102.75L540.98 102.75ZM544.43 102.53L545.03 103.2L544.71 105.88L543.95 106.55L543.36 105.88L543.68 103.2ZM543.84 107.45L544.44 108.12L544.12 110.8L543.36 111.48L542.77 110.8L543.09 108.12ZM539.21 111.93L539.96 111.25L542.26 111.25L542.86 111.93L542.1 112.6L539.8 112.6ZM539.29 107.45L539.89 108.12L539.57 110.8L538.81 111.48L538.22 110.8L538.54 108.12ZM539.88 102.53L540.48 103.2L540.16 105.88L539.4 106.55L538.81 105.88L539.13 103.2ZM539.8 107L540.55 106.33L542.85 106.33L543.45 107L542.69 107.67L540.39 107.67Z" fill="#3b5c45" stroke="none" />
+    <g fill="#3b5c45" stroke="none" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="middle">
+      <text x="525.6" y="124.6" font-size="3.2">M</text>
+      <text x="536" y="124.6" font-size="3.2">S</text>
+      <text x="504" y="131.8" font-size="3.3">MIN</text>
+      <text x="522" y="131.8" font-size="3.3">SEC</text>
+      <text x="540" y="131.8" font-size="2.5">START/STOP</text>
+      <text x="512.5" y="147.3" font-size="2.1">CLEAR</text>
+    </g>
+    <g fill="#6aa877" stroke-width="1.8">
+      <circle cx="504" cy="138.6" r="4.8" />
+      <circle cx="522" cy="138.6" r="4.8" />
+      <circle cx="540" cy="138.6" r="4.8" />
+    </g>
+    <path d="M502.4 144.6V146.4H507.6M517.4 146.4H522.6V144.6" stroke-width=".8" />
+  </g>
+</svg>
