@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 360" role="img" aria-labelledby="churros-step-dial-title">
+  <!--
+    츄러스 굽는 법 2단계 그림 (2026-12-16, Claude). 조작판의 큰 다이얼을 5배로 키운 모습.
+    크롬 테 맨 위 V 표시는 움직이지 않고, 검은 숫자판이 손잡이와 함께 돈다. V 밑에 온 글자가 맞춘 값이다.
+    여기서는 HI에 맞춘 모습이고, 표시와 HI 글자만 노랑으로 칠했다. 바탕은 조작판의 잉크 면.
+    숫자판 글자는 둘레를 따라 바깥쪽을 보고, 시계 방향으로 HI · 6 · 5 · 4 · 3 · 2 · LO · OFF 순서다.
+    색은 src/styles/tokens.css 값과 그 섞음(churros-machine.svg 맨 위 주석과 같음)을 그대로 옮겼다.
+    노랑(데이지 #f2c230)은 사이트에서 "눌러볼 것"의 색이라, 이 그림에서도 손댈 곳에만 썼다.
+    공식 자산이 아니다. 사용자가 준 기계 사진을 보고 그렸다.
+  -->
+  <title id="churros-step-dial-title">츄러스 굽는 법 2단계: 온도 다이얼을 HI에 맞춘 모습</title>
+
+  <rect width="540" height="360" fill="#3b5c45" />
+  <g fill="none" stroke="#3b5c45" stroke-linecap="round" stroke-linejoin="round">
+    <!-- 크롬 테와 반짝임 -->
+    <circle cx="270" cy="180" r="150" fill="#edeee7" stroke-width="4" />
+    <path d="M138.63 144.8A136 136 0 0 1 212.52 56.74M390.08 116.15A136 136 0 0 1 396.1 230.95" stroke="#fffdf7" stroke-width="6" />
+    <circle cx="270" cy="180" r="126" stroke-width="1.5" stroke-opacity=".45" />
+    <!-- 검은 숫자판: 눈금 열여섯, 글자 여덟 -->
+    <circle cx="270" cy="180" r="121.5" fill="#2d4736" stroke="none" />
+    <path d="M270 72.5L270 65M311.14 80.68L314.01 73.75M346.01 103.99L351.32 98.68M369.32 138.86L376.25 135.99M377.5 180L385 180M369.32 221.14L376.25 224.01M346.01 256.01L351.32 261.32M311.14 279.32L314.01 286.25M270 287.5L270 295M228.86 279.32L225.99 286.25M193.99 256.01L188.68 261.32M170.68 221.14L163.75 224.01M162.5 180L155 180M170.68 138.86L163.75 135.99M193.99 103.99L188.68 98.68M228.86 80.68L225.99 73.75" stroke="#fff8ec" stroke-width="4.5" stroke-linecap="butt" />
+    <g fill="#fff8ec" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" text-anchor="middle">
+      <text x="270" y="96" transform="rotate(45 270 180)">6</text>
+      <text x="270" y="96" transform="rotate(90 270 180)">5</text>
+      <text x="270" y="96" transform="rotate(135 270 180)">4</text>
+      <text x="270" y="96" transform="rotate(180 270 180)">3</text>
+      <text x="270" y="96" transform="rotate(225 270 180)">2</text>
+      <text x="270" y="96" transform="rotate(270 270 180)">LO</text>
+      <text x="270" y="96" transform="rotate(315 270 180)">OFF</text>
+    </g>
+    <text x="270" y="98" fill="#f2c230" stroke="none" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" text-anchor="middle">HI</text>
+    <!-- 손잡이 막대 (HI에 맞추면 10시 반 ~ 4시 반 방향) -->
+    <g transform="rotate(-135 270 180)">
+      <rect x="205" y="140" width="130" height="80" rx="30" fill="#3b5c45" stroke="#fffdf7" stroke-width="3" stroke-opacity=".4" />
+      <path d="M220 152H320" stroke="#fffdf7" stroke-width="2.5" stroke-opacity=".3" />
+      <rect x="217.5" y="163" width="105" height="34" rx="5" fill="#edeee7" stroke-width="2.5" />
+      <path d="M230 173H310M230 186H290" stroke-width="2" stroke-opacity=".3" />
+    </g>
+    <!-- 크롬 테 위의 고정 표시: 이 밑에 온 글자가 맞춘 값 -->
+    <path d="M255 33L270 52.5L285 33Z" fill="#f2c230" stroke-width="3" />
+  </g>
+</svg>

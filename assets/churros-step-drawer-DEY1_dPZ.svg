@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 398 540 360" role="img" aria-labelledby="churros-step-drawer-title">
+  <!--
+    츄러스 굽는 법 1단계 그림 (2026-12-16, Claude). 유리문 아래 굽는 칸(검은 둥근 손잡이가 달린 서랍)을
+    당겨 연 모습, 그 안 호일 위 츄러스를 가리키는 노란 화살표, 잡을 손잡이 끝의 노란 테.
+    사용자 설명: 츄러스는 유리 안이 아니라 아래 손잡이 칸을 열고 굽는다. 유리 안은 구운 것을 두는 보관 칸이다.
+    사진에서 그 칸 위 틈으로 안쪽 호일이 보이고, 손잡이가 가운데 하나라 당겨 빼는 서랍으로 그렸다.
+    churros-machine.svg 의 좌표를 그대로 쓰고(유리문 부분은 그 파일에서 옮겨 옴) 아래쪽만 잘라 보인다.
+    서랍은 위에서 내려다본 각도라 당긴 만큼(66) 아래로 내려 그렸고, 뒤의 판과 놋쇠 손잡이는 서랍에 가려진다.
+    색은 src/styles/tokens.css 값과 그 섞음(churros-machine.svg 맨 위 주석과 같음)을 그대로 옮겼다.
+    노랑(데이지 #f2c230)은 사이트에서 "눌러볼 것"의 색이라, 이 그림에서도 손댈 곳에만 썼다.
+    공식 자산이 아니다. 사용자가 준 기계 사진을 보고 그렸다.
+  -->
+  <title id="churros-step-drawer-title">츄러스 굽는 법 1단계: 아래 굽는 칸을 열고 츄러스 넣기</title>
+
+  <defs>
+    <clipPath id="glass-left">
+      <rect x="127" y="220" width="147" height="256" rx="2" />
+    </clipPath>
+    <clipPath id="glass-right">
+      <rect x="328" y="220" width="147" height="256" rx="2" />
+    </clipPath>
+
+    <!-- 포장한 츄러스 한 봉 (가운데가 0,0). 체크무늬 띠가 아래쪽, 위로 츄러스 끝이 나온다. -->
+    <g id="sleeve">
+      <rect x="-5.5" y="-35" width="11" height="14" rx="5.5" fill="#f9d979" stroke-width="2" />
+      <path d="M-2 -32v8M2 -31v8" stroke-width="1" stroke-opacity=".5" />
+      <rect x="-9" y="-26" width="18" height="52" rx="1.5" fill="#f2c230" stroke="none" />
+      <path d="M-9 8h4.5v4.5h-4.5zM0 8h4.5v4.5H0zM-4.5 12.5H0V17h-4.5zM4.5 12.5H9V17H4.5zM-9 17h4.5v4.5h-4.5zM0 17h4.5v4.5H0zM-4.5 21.5H0V26h-4.5zM4.5 21.5H9V26H4.5z" fill="#fffdf7" stroke="none" />
+      <path d="M-9 8H9" stroke-width="1.5" />
+      <rect x="-9" y="-26" width="18" height="52" rx="1.5" stroke-width="2" />
+    </g>
+
+    <!-- 유리 너머 기계 안. 두 유리에 같은 그림을 각각 잘라 넣는다. -->
+    <g id="inside">
+      <!-- 안쪽 천장 모서리와 뒤 모서리 -->
+      <path d="M127 220L146 233H456L475 220M146 233V364M456 233V364" stroke-width="1.5" stroke-opacity=".45" />
+      <!-- 왼쪽 안의 흰 둥근 덮개 둘 -->
+      <path d="M148 364V332a27 27 0 0 1 54 0V364Z" fill="#fffdf7" stroke-width="2" stroke-opacity=".55" />
+      <path d="M208 364V332a27 27 0 0 1 54 0V364Z" fill="#fffdf7" stroke-width="2" stroke-opacity=".55" />
+      <!-- 오른쪽 안에 세운 봉 -->
+      <path d="M420 236V364" stroke-width="8" />
+      <path d="M420 236V364" stroke="#fffdf7" stroke-width="4.5" />
+      <!-- 쟁반 아래 그늘 -->
+      <rect x="127" y="420" width="348" height="56" fill="#c4cdc2" stroke="none" />
+      <!-- 호일 깐 쟁반 -->
+      <path d="M150 364H452L470 414H132Z" fill="#edeee7" stroke-width="2" />
+      <path d="M158 372l6 4-3 5 7 3M248 369l5 6 6-2 4 5M296 380l-4 6 6 3M318 371l6 3-2 6M462 402l-8-3-2 6M142 404l8-2 3 4M200 410l6-3 5 3" stroke-width="1.1" stroke-opacity=".45" />
+      <rect x="128" y="414" width="346" height="9" rx="2" fill="#dce0d7" stroke-width="2.5" />
+      <path d="M140 414l5 4 6-3 7 4M296 414l6 3 5-3M420 414l4 4 7-2" stroke-width="1" stroke-opacity=".5" />
+      <!-- 왼쪽: 포장한 츄러스 세 봉 -->
+      <use href="#sleeve" transform="translate(166 390) rotate(28)" />
+      <use href="#sleeve" transform="translate(194 389) rotate(28)" />
+      <use href="#sleeve" transform="translate(222 391) rotate(28)" />
+      <!-- 오른쪽: 츄러스 여덟 개. 한 개 = 잉크 윤곽 + 노릇한 몸 + 골 두 줄 -->
+      <path d="M346 370L368 410" stroke-width="11" />
+      <path d="M346 370L368 410" stroke="#f9d979" stroke-width="7.5" />
+      <path d="M348.94 371.81L368.04 406.55M345.96 373.45L365.06 408.19" stroke-width="1" stroke-opacity=".45" />
+      <path d="M358 370L380 410" stroke-width="11" />
+      <path d="M358 370L380 410" stroke="#f9d979" stroke-width="7.5" />
+      <path d="M360.94 371.81L380.04 406.55M357.96 373.45L377.06 408.19" stroke-width="1" stroke-opacity=".45" />
+      <path d="M370 370L392 410" stroke-width="11" />
+      <path d="M370 370L392 410" stroke="#f9d979" stroke-width="7.5" />
+      <path d="M372.94 371.81L392.04 406.55M369.96 373.45L389.06 408.19" stroke-width="1" stroke-opacity=".45" />
+      <path d="M382 370L404 410" stroke-width="11" />
+      <path d="M382 370L404 410" stroke="#f9d979" stroke-width="7.5" />
+      <path d="M384.94 371.81L404.04 406.55M381.96 373.45L401.06 408.19" stroke-width="1" stroke-opacity=".45" />
+      <path d="M394 370L416 410" stroke-width="11" />
+      <path d="M394 370L416 410" stroke="#f9d979" stroke-width="7.5" />
+      <path d="M396.94 371.81L416.04 406.55M393.96 373.45L413.06 408.19" stroke-width="1" stroke-opacity=".45" />
+      <path d="M406 370L428 410" stroke-width="11" />
+      <path d="M406 370L428 410" stroke="#f9d979" stroke-width="7.5" />
+      <path d="M408.94 371.81L428.04 406.55M405.96 373.45L425.06 408.19" stroke-width="1" stroke-opacity=".45" />
+      <path d="M418 370L440 410" stroke-width="11" />
+      <path d="M418 370L440 410" stroke="#f9d979" stroke-width="7.5" />
+      <path d="M420.94 371.81L440.04 406.55M417.96 373.45L437.06 408.19" stroke-width="1" stroke-opacity=".45" />
+      <path d="M430 370L452 410" stroke-width="11" />
+      <path d="M430 370L452 410" stroke="#f9d979" stroke-width="7.5" />
+      <path d="M432.94 371.81L452.04 406.55M429.96 373.45L449.06 408.19" stroke-width="1" stroke-opacity=".45" />
+    </g>
+  </defs>
+
+  <!-- 자른 틀 밖은 새 탭에서 크게 열 때 위아래 빈칸에 비치지 않게 잘라 낸다 -->
+  <clipPath id="churros-step-drawer-frame">
+    <rect x="30" y="398" width="540" height="360" />
+  </clipPath>
+  <rect x="30" y="398" width="540" height="360" fill="#ffe3e8" />
+  <g clip-path="url(#churros-step-drawer-frame)" fill="none" stroke="#3b5c45" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28 750H572" stroke-width="2.5" stroke-opacity=".4" />
+    <rect x="56" y="54" width="490" height="692" rx="4" fill="#edeee7" stroke-width="4" />
+    <path d="M86 58V738M516 58V738" stroke-width="2.5" />
+    <path d="M64 62V734M538 62V734" stroke-width="1.5" stroke-opacity=".3" />
+    <path d="M56 738H546V742a4 4 0 0 1-4 4H60a4 4 0 0 1-4-4Z" fill="#dce0d7" stroke-width="4" />
+
+    <!-- 위: 보관 칸(유리문 두 짝, 닫힌 채) -->
+    <!-- ── 가운데: 유리문 두 짝. 문틀은 네 모서리를 45도로 이어 붙였다 ── -->
+    <rect x="101" y="194" width="199" height="306" rx="3" fill="#edeee7" stroke-width="4" />
+    <rect x="108" y="201" width="185" height="292" rx="2" stroke-width="1.5" stroke-opacity=".4" />
+    <rect x="302" y="194" width="199" height="306" rx="3" fill="#edeee7" stroke-width="4" />
+    <rect x="309" y="201" width="185" height="292" rx="2" stroke-width="1.5" stroke-opacity=".4" />
+    <path d="M101 194L123 216M300 194L278 216M101 500L123 480M300 500L278 480M302 194L324 216M501 194L479 216M302 500L324 480M501 500L479 480" stroke-width="1.5" stroke-opacity=".5" />
+    <rect x="123" y="216" width="155" height="264" rx="2" fill="#fde9a9" stroke-width="2" />
+    <rect x="127" y="220" width="147" height="256" rx="2" fill="#e4e2d5" stroke-width="2" />
+    <rect x="324" y="216" width="155" height="264" rx="2" fill="#fde9a9" stroke-width="2" />
+    <rect x="328" y="220" width="147" height="256" rx="2" fill="#e4e2d5" stroke-width="2" />
+    <use href="#inside" clip-path="url(#glass-left)" />
+    <use href="#inside" clip-path="url(#glass-right)" />
+    <rect x="127" y="220" width="147" height="256" rx="2" stroke-width="2" />
+    <rect x="328" y="220" width="147" height="256" rx="2" stroke-width="2" />
+    <!-- 유리 반사 -->
+    <path d="M138 302L178 238M440 304L466 262" stroke="#fffdf7" stroke-width="3" />
+    <path d="M150 318L196 244M452 318L470 290" stroke="#fffdf7" stroke-width="1.6" />
+
+    <!-- 경첩 넷 -->
+    <g fill="#dce0d7" stroke-width="2.5">
+      <rect x="89" y="200" width="14" height="58" rx="3" />
+      <rect x="89" y="436" width="14" height="58" rx="3" />
+      <rect x="499" y="206" width="14" height="58" rx="3" />
+      <rect x="499" y="438" width="14" height="58" rx="3" />
+    </g>
+    <path d="M96 203V255M96 439V491M506 209V261M506 441V493" stroke-width="1.5" stroke-opacity=".6" />
+    <path d="M99.5 212h.01M99.5 246h.01M99.5 448h.01M99.5 482h.01M502.5 218h.01M502.5 252h.01M502.5 450h.01M502.5 484h.01" stroke-width="2.6" />
+
+    <!-- 문 손잡이 둘: 금속 막대 가운데에 나무 손잡이 -->
+    <rect x="283" y="304" width="12" height="7" rx="2" fill="#dce0d7" stroke-width="2" />
+    <rect x="283" y="409" width="12" height="7" rx="2" fill="#dce0d7" stroke-width="2" />
+    <rect x="285" y="298" width="8" height="124" rx="4" fill="#edeee7" stroke-width="2.5" />
+    <rect x="283.5" y="330" width="11" height="62" rx="3" fill="#e08d3e" stroke-width="2.5" />
+    <path d="M287 336v50M291 340v44" stroke-width="1" stroke-opacity=".45" />
+    <rect x="307" y="304" width="12" height="7" rx="2" fill="#dce0d7" stroke-width="2" />
+    <rect x="307" y="409" width="12" height="7" rx="2" fill="#dce0d7" stroke-width="2" />
+    <rect x="309" y="298" width="8" height="124" rx="4" fill="#edeee7" stroke-width="2.5" />
+    <rect x="307.5" y="330" width="11" height="62" rx="3" fill="#e08d3e" stroke-width="2.5" />
+    <path d="M311 336v50M315 340v44" stroke-width="1" stroke-opacity=".45" />
+
+    <!-- 문 밑 판 -->
+    <rect x="92" y="502" width="418" height="42" fill="#edeee7" stroke-width="2.5" />
+    <path d="M98 508H504" stroke-width="1.5" stroke-opacity=".3" />
+    <!-- 서랍이 빠져나온 자리(어두운 안쪽)와 서랍 뒤에 가려진 맨 아래 판, 점검표 -->
+    <rect x="92" y="544" width="418" height="74" fill="#3b5c45" stroke="none" />
+    <rect x="92" y="666" width="418" height="72" fill="#dce0d7" stroke-width="2.5" />
+    <path d="M118 684h46M150 712h34M226 700h52M300 724h40" stroke-width="1" stroke-opacity=".25" />
+    <!-- 붙여 둔 점검표: 제목 줄, 두 묶음 머리 줄, 점검일 · 확인 칸, 빈 줄 일곱 -->
+    <rect x="386" y="665" width="95" height="71" fill="#fffdf7" stroke-width="1.8" />
+    <path d="M417.3 669.4h9m1.8 0h6m1.8 0h6m1.8 0h6M400 675.2h22.5M444.5 675.2h22.5" stroke-width="1.1" stroke-opacity=".55" />
+    <path d="M389 672.4H478V734.5H389ZM389 677.8H478M389 683.4H478M389 690.7H478M389 698H478M389 705.3H478M389 712.6H478M389 719.9H478M389 727.2H478M433.5 672.4V734.5M411.25 677.8V734.5M455.75 677.8V734.5" stroke-width=".8" stroke-opacity=".55" />
+    <g fill="#3b5c45" fill-opacity=".75" stroke="none" font-family="'Malgun Gothic', 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif" font-size="3" font-weight="700" text-anchor="middle">
+      <text x="400.1" y="682.1">점검일</text>
+      <text x="422.4" y="682.1">확인</text>
+      <text x="444.6" y="682.1">점검일</text>
+      <text x="466.9" y="682.1">확인</text>
+    </g>
+
+    <!-- 당겨 연 굽는 칸: 호일 깐 바닥 위 츄러스, 양옆 벽, 테두리 -->
+    <rect x="98" y="550" width="406" height="64" fill="#edeee7" stroke="none" />
+    <rect x="98" y="548" width="406" height="8" fill="#3b5c45" fill-opacity=".3" stroke="none" />
+    <path d="M120 590l6 4-3 5 7 3M170 566l5 6 6-2 4 5M420 572l-4 6 6 3M452 596l6 3-2 6M480 566l-8 3 2 6M140 608l8-2 3 4M440 610l6-3 5 3" stroke-width="1.1" stroke-opacity=".45" />
+    <path d="M206 563L214 603" stroke-width="11" />
+    <path d="M206 563L214 603" stroke="#f9d979" stroke-width="7.5" />
+    <path d="M209.4 565.2L216.4 600.2M205.1 566.2L212.1 601.2" stroke-width="1" stroke-opacity=".45" />
+    <path d="M232 563L240 603" stroke-width="11" />
+    <path d="M232 563L240 603" stroke="#f9d979" stroke-width="7.5" />
+    <path d="M235.4 565.2L242.4 600.2M231.1 566.2L238.1 601.2" stroke-width="1" stroke-opacity=".45" />
+    <path d="M258 563L266 603" stroke-width="11" />
+    <path d="M258 563L266 603" stroke="#f9d979" stroke-width="7.5" />
+    <path d="M261.4 565.2L268.4 600.2M257.1 566.2L264.1 601.2" stroke-width="1" stroke-opacity=".45" />
+    <path d="M284 563L292 603" stroke-width="11" />
+    <path d="M284 563L292 603" stroke="#f9d979" stroke-width="7.5" />
+    <path d="M287.4 565.2L294.4 600.2M283.1 566.2L290.1 601.2" stroke-width="1" stroke-opacity=".45" />
+    <path d="M310 563L318 603" stroke-width="11" />
+    <path d="M310 563L318 603" stroke="#f9d979" stroke-width="7.5" />
+    <path d="M313.4 565.2L320.4 600.2M309.1 566.2L316.1 601.2" stroke-width="1" stroke-opacity=".45" />
+    <path d="M336 563L344 603" stroke-width="11" />
+    <path d="M336 563L344 603" stroke="#f9d979" stroke-width="7.5" />
+    <path d="M339.4 565.2L346.4 600.2M335.1 566.2L342.1 601.2" stroke-width="1" stroke-opacity=".45" />
+    <path d="M362 563L370 603" stroke-width="11" />
+    <path d="M362 563L370 603" stroke="#f9d979" stroke-width="7.5" />
+    <path d="M365.4 565.2L372.4 600.2M361.1 566.2L368.1 601.2" stroke-width="1" stroke-opacity=".45" />
+    <path d="M388 563L396 603" stroke-width="11" />
+    <path d="M388 563L396 603" stroke="#f9d979" stroke-width="7.5" />
+    <path d="M391.4 565.2L398.4 600.2M387.1 566.2L394.1 601.2" stroke-width="1" stroke-opacity=".45" />
+    <rect x="92" y="548" width="6" height="66" fill="#dce0d7" stroke-width="1.5" />
+    <rect x="504" y="548" width="6" height="66" fill="#dce0d7" stroke-width="1.5" />
+    <rect x="92" y="548" width="418" height="66" stroke-width="2.5" />
+    <!-- 서랍 앞판과 앞으로 꺾인 위 턱 -->
+    <rect x="92" y="620" width="418" height="54" fill="#edeee7" stroke-width="2.5" />
+    <rect x="88" y="614" width="426" height="8" rx="2" fill="#fffdf7" stroke-width="3" />
+    <path d="M104 637H268M334 637H498" stroke-width="1" stroke-opacity=".18" />
+    <!-- 검은 둥근 손잡이 (앞판 가운데 위쪽). 끝에 잡을 곳 노란 테 -->
+    <path d="M287 666V631.5a14 4.5 0 0 1 28 0V666Z" fill="#3b5c45" stroke-width="2.5" />
+    <path d="M292.6 634.5V658" stroke="#edeee7" stroke-width="2" stroke-opacity=".5" />
+    <ellipse cx="301" cy="666" rx="19.5" ry="16" stroke-width="9" />
+    <ellipse cx="301" cy="666" rx="19.5" ry="16" stroke="#f2c230" stroke-width="5" />
+    <ellipse cx="301" cy="666" rx="14" ry="11" fill="#2d4736" stroke-width="2.5" />
+    <ellipse cx="301" cy="666" rx="11.4" ry="8.8" stroke="#edeee7" stroke-width="1" stroke-opacity=".45" />
+    <ellipse cx="301" cy="666" rx="4.8" ry="3.9" fill="#dce0d7" stroke-width="1.3" />
+    <ellipse cx="301" cy="666" rx="2.6" ry="2" fill="#3b5c45" stroke="none" />
+    <!-- 넣는 곳: 노란 화살표가 굽는 칸 안 츄러스를 가리킨다 -->
+    <path d="M289 482H313V534H330L301 566L272 534H289Z" fill="#f2c230" stroke-width="3.5" />
+  </g>
+</svg>
